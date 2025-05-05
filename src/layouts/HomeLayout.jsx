@@ -13,7 +13,7 @@ const HomeLayout = () => {
       <Navbar></Navbar>
       <Banner></Banner>
       </header>
-      <main className='grid grid-cols-12 w-11/12 mx-auto'>
+      <main className='grid grid-cols-12 w-11/12 mx-auto gap-5'>
       
         
         <aside className='col-span-3'>
