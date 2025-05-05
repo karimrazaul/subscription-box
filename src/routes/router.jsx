@@ -17,8 +17,9 @@ const router= createBrowserRouter(
           element:<Home></Home>,
         },
         {
-          path:"/categorie/:id",
-          element:<Categorie></Categorie>
+          path:"/category/:id",
+          element:<Categorie></Categorie>,
+          loader: ()=> fetch('/products.json'),
         },
         
       ]

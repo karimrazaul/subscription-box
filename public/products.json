@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1,
+    "name": "GlowCrate",
+    "thumbnail": "https://example.com/thumbnails/glowcrate.jpg",
+    "banner": "https://example.com/banners/glowcrate.jpg",
+    "images": [
+      "https://example.com/images/glowcrate_1.jpg",
+      "https://example.com/images/glowcrate_2.jpg",
+      "https://example.com/images/glowcrate_3.jpg",
+      "https://example.com/images/glowcrate_4.jpg",
+      "https://example.com/images/glowcrate_5.jpg",
+      "https://example.com/images/glowcrate_6.jpg"
+    ],
+    "frequency": "Monthly",
+    "price": 29.99,
+    "description": "A luxurious box of handpicked beauty essentials delivered straight to your door.",
+    "tech_category": "Skincare",
+    "features": ["Cruelty-Free Products", "Travel Size Included", "Exclusive Brand Collaborations"],
+    "subscription_benefits": ["Free shipping", "Early access to new launches", "Points on every purchase"],
+    "rating": 4.7,
+    "number_of_reviews": 412
+  },
+  {
+    "id": 2,
+    "name": "LuxeBloom Box",
+    "thumbnail": "https://example.com/thumbnails/luxebloom_box.jpg",
+    "banner": "https://example.com/banners/luxebloom_box.jpg",
+    "images": [
+      "https://example.com/images/luxebloom_box_1.jpg",
+      "https://example.com/images/luxebloom_box_2.jpg",
+      "https://example.com/images/luxebloom_box_3.jpg",
+      "https://example.com/images/luxebloom_box_4.jpg",
+      "https://example.com/images/luxebloom_box_5.jpg",
+      "https://example.com/images/luxebloom_box_6.jpg"
+    ],
+    "frequency": "Quarterly",
+    "price": 34.99,
+    "description": "Indulge in a curated mix of clean, vegan, and cruelty-free beauty products.",
+    "tech_category": "Makeup",
+    "features": ["Vegan Formulas", "Dermatologist Approved", "Clean Beauty Certified"],
+    "subscription_benefits": ["Surprise gift inside", "Free shipping", "Member-only discounts"],
+    "rating": 4.5,
+    "number_of_reviews": 288
+  },
+  {
+      "id": 3,
+      "name": "Serenity SkinBox",
+      "thumbnail": "https://example.com/thumbnails/serenity_skinbox.jpg",
+      "banner": "https://example.com/banners/serenity_skinbox.jpg",
+      "images": [
+        "https://example.com/images/serenity_1.jpg",
+        "https://example.com/images/serenity_2.jpg",
+        "https://example.com/images/serenity_3.jpg",
+        "https://example.com/images/serenity_4.jpg",
+        "https://example.com/images/serenity_5.jpg",
+        "https://example.com/images/serenity_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 24.99,
+      "description": "Natural skincare products to calm and rejuvenate your skin every month.",
+      "tech_category": "Skincare",
+      "features": ["All-natural Ingredients", "Sustainable Packaging", "Hypoallergenic"],
+      "subscription_benefits": ["10% off all purchases", "Priority support", "Bonus item every 3 months"],
+      "rating": 4.6,
+      "number_of_reviews": 320
+    },
+    {
+      "id": 4,
+      "name": "EcoGlam Kit",
+      "thumbnail": "https://example.com/thumbnails/ecoglam_kit.jpg",
+      "banner": "https://example.com/banners/ecoglam_kit.jpg",
+      "images": [
+        "https://example.com/images/ecoglam_1.jpg",
+        "https://example.com/images/ecoglam_2.jpg",
+        "https://example.com/images/ecoglam_3.jpg",
+        "https://example.com/images/ecoglam_4.jpg",
+        "https://example.com/images/ecoglam_5.jpg",
+        "https://example.com/images/ecoglam_6.jpg"
+      ],
+      "frequency": "Bi-Monthly",
+      "price": 27.50,
+      "description": "Eco-conscious beauty essentials for the green-minded glam lover.",
+      "tech_category": "Makeup",
+      "features": ["Plastic-Free", "Refillable Options", "Eco-Friendly Brands"],
+      "subscription_benefits": ["Free returns", "Exclusive tutorials", "Eco reward points"],
+      "rating": 4.3,
+      "number_of_reviews": 210
+    },
+    {
+      "id": 5,
+      "name": "Radiant Rituals",
+      "thumbnail": "https://example.com/thumbnails/radiant_rituals.jpg",
+      "banner": "https://example.com/banners/radiant_rituals.jpg",
+      "images": [
+        "https://example.com/images/radiant_1.jpg",
+        "https://example.com/images/radiant_2.jpg",
+        "https://example.com/images/radiant_3.jpg",
+        "https://example.com/images/radiant_4.jpg",
+        "https://example.com/images/radiant_5.jpg",
+        "https://example.com/images/radiant_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 32.99,
+      "description": "A deluxe skincare and wellness box to elevate your beauty rituals.",
+      "tech_category": "Wellness",
+      "features": ["Aromatherapy Included", "Spa-Grade Products", "Mindfulness Tools"],
+      "subscription_benefits": ["Meditation access", "Wellness guide eBook", "Free shipping"],
+      "rating": 4.8,
+      "number_of_reviews": 452
+    },
+    {
+      "id": 6,
+      "name": "GlowNest",
+      "thumbnail": "https://example.com/thumbnails/glownest.jpg",
+      "banner": "https://example.com/banners/glownest.jpg",
+      "images": [
+        "https://example.com/images/glownest_1.jpg",
+        "https://example.com/images/glownest_2.jpg",
+        "https://example.com/images/glownest_3.jpg",
+        "https://example.com/images/glownest_4.jpg",
+        "https://example.com/images/glownest_5.jpg",
+        "https://example.com/images/glownest_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 30.00,
+      "description": "Discover trending skincare items from global luxury brands.",
+      "tech_category": "Skincare",
+      "features": ["International Brands", "Exclusive Drops", "Hydration Boosters"],
+      "subscription_benefits": ["Points for reviews", "Birthday gift", "Early restock access"],
+      "rating": 4.4,
+      "number_of_reviews": 378
+    },
+    {
+      "id": 7,
+      "name": "FreshFace Vault",
+      "thumbnail": "https://example.com/thumbnails/freshface_vault.jpg",
+      "banner": "https://example.com/banners/freshface_vault.jpg",
+      "images": [
+        "https://example.com/images/freshface_1.jpg",
+        "https://example.com/images/freshface_2.jpg",
+        "https://example.com/images/freshface_3.jpg",
+        "https://example.com/images/freshface_4.jpg",
+        "https://example.com/images/freshface_5.jpg",
+        "https://example.com/images/freshface_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 22.99,
+      "description": "Monthly essentials to keep your skin clean, hydrated, and glowing.",
+      "tech_category": "Skincare",
+      "features": ["Minimalist Skincare", "Non-comedogenic", "Dermatologist Tested"],
+      "subscription_benefits": ["Loyalty points", "Product sneak peeks", "Free samples"],
+      "rating": 4.2,
+      "number_of_reviews": 275
+    },
+    {
+      "id": 8,
+      "name": "Beauty Bloom",
+      "thumbnail": "https://example.com/thumbnails/beauty_bloom.jpg",
+      "banner": "https://example.com/banners/beauty_bloom.jpg",
+      "images": [
+        "https://example.com/images/beauty_bloom_1.jpg",
+        "https://example.com/images/beauty_bloom_2.jpg",
+        "https://example.com/images/beauty_bloom_3.jpg",
+        "https://example.com/images/beauty_bloom_4.jpg",
+        "https://example.com/images/beauty_bloom_5.jpg",
+        "https://example.com/images/beauty_bloom_6.jpg"
+      ],
+      "frequency": "Quarterly",
+      "price": 39.99,
+      "description": "A seasonal bouquet of clean beauty items and botanical treatments.",
+      "tech_category": "Makeup",
+      "features": ["Herbal Ingredients", "Botanical Scents", "Seasonally Curated"],
+      "subscription_benefits": ["Seasonal bonuses", "Free e-magazine", "Plant a tree program"],
+      "rating": 4.6,
+      "number_of_reviews": 190
+    },
+    {
+      "id": 9,
+      "name": "ChicSkin Box",
+      "thumbnail": "https://example.com/thumbnails/chicskin_box.jpg",
+      "banner": "https://example.com/banners/chicskin_box.jpg",
+      "images": [
+        "https://example.com/images/chicskin_1.jpg",
+        "https://example.com/images/chicskin_2.jpg",
+        "https://example.com/images/chicskin_3.jpg",
+        "https://example.com/images/chicskin_4.jpg",
+        "https://example.com/images/chicskin_5.jpg",
+        "https://example.com/images/chicskin_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 28.00,
+      "description": "Premium skincare with a modern twist, curated by top estheticians.",
+      "tech_category": "Skincare",
+      "features": ["Esthetician Recommended", "Brightening Focus", "Gentle Formulas"],
+      "subscription_benefits": ["Free tools included", "Video tutorials", "Monthly skincare quiz"],
+      "rating": 4.7,
+      "number_of_reviews": 342
+    },
+    {
+      "id": 10,
+      "name": "Lush Looks Club",
+      "thumbnail": "https://example.com/thumbnails/lush_looks_club.jpg",
+      "banner": "https://example.com/banners/lush_looks_club.jpg",
+      "images": [
+        "https://example.com/images/lush_1.jpg",
+        "https://example.com/images/lush_2.jpg",
+        "https://example.com/images/lush_3.jpg",
+        "https://example.com/images/lush_4.jpg",
+        "https://example.com/images/lush_5.jpg",
+        "https://example.com/images/lush_6.jpg"
+      ],
+      "frequency": "Bi-Monthly",
+      "price": 35.00,
+      "description": "A luxury mix of cosmetics for your eyes, lips, and cheeks.",
+      "tech_category": "Makeup",
+      "features": ["Celebrity-Inspired Looks", "Full-Size Products", "Trendy Shades"],
+      "subscription_benefits": ["Get featured on our socials", "VIP shades access", "Free shipping"],
+      "rating": 4.5,
+      "number_of_reviews": 198
+    },
+    {
+      "id": 11,
+      "name": "WellNest Beauty",
+      "thumbnail": "https://example.com/thumbnails/wellnest_beauty.jpg",
+      "banner": "https://example.com/banners/wellnest_beauty.jpg",
+      "images": [
+        "https://example.com/images/wellnest_1.jpg",
+        "https://example.com/images/wellnest_2.jpg",
+        "https://example.com/images/wellnest_3.jpg",
+        "https://example.com/images/wellnest_4.jpg",
+        "https://example.com/images/wellnest_5.jpg",
+        "https://example.com/images/wellnest_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 31.99,
+      "description": "Holistic beauty essentials to nourish your skin, body, and soul.",
+      "tech_category": "Wellness",
+      "features": ["Herbal Remedies", "Sustainable Brands", "Holistic Experts"],
+      "subscription_benefits": ["Virtual wellness events", "Mind-body journal", "Discounts on retreats"],
+      "rating": 4.9,
+      "number_of_reviews": 499
+    },
+    {
+      "id": 12,
+      "name": "Glow & Go Kit",
+      "thumbnail": "https://example.com/thumbnails/glow_go_kit.jpg",
+      "banner": "https://example.com/banners/glow_go_kit.jpg",
+      "images": [
+        "https://example.com/images/glowgo_1.jpg",
+        "https://example.com/images/glowgo_2.jpg",
+        "https://example.com/images/glowgo_3.jpg",
+        "https://example.com/images/glowgo_4.jpg",
+        "https://example.com/images/glowgo_5.jpg",
+        "https://example.com/images/glowgo_6.jpg"
+      ],
+      "frequency": "Monthly",
+      "price": 26.50,
+      "description": "Portable beauty picks for people on the go—stay glowing anywhere.",
+      "tech_category": "Makeup",
+      "features": ["Travel-Friendly", "Quick-Use Items", "Long-Lasting"],
+      "subscription_benefits": ["Airport-safe products", "Mini bag included", "Makeup hacks newsletter"],
+      "rating": 4.4,
+      "number_of_reviews": 260
+    }
+  ]
+  
+
