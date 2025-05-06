@@ -9,8 +9,8 @@ const Products = ({products}) => {
     //   </div>
     //   <img src={products.images} alt="" />
     // </div>
-    <div className='flex gap-5'>
-      <div className="card bg-base-100 w-96 shadow-sm">
+    <div className='grid grid-cols-2 gap-5'>
+      <div className="card bg-base-100 w-100 shadow-sm">
   <figure className="px-5 pt-5">
     <img
       src={products.banner}
@@ -18,14 +18,14 @@ const Products = ({products}) => {
       className="rounded-xl" />
   </figure>
   <div className="card-body items-center text-center">
-    <h2 className="card-title">Card Title</h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <h2 className="card-title">{products.name}</h2>
+    <p>{products.description}</p>
     <div className="card-actions">
       <button className="btn btn-primary">{products.Button}</button>
     </div>
   </div>
 </div>
-<div className="card bg-base-100 w-96 shadow-sm">
+<div className="card bg-base-100 w-100 shadow-sm">
   <figure className="px-5 pt-5">
     <img
       src={products.thumbnail}
@@ -33,8 +33,68 @@ const Products = ({products}) => {
       className="rounded-xl" />
   </figure>
   <div className="card-body items-center text-center">
-    <h2 className="card-title">Card Title</h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <h2 className="card-title">{products.name}</h2>
+    <p>{products.description}</p>
+    <div className="card-actions">
+      <button className="btn btn-primary">{products.Button}</button>
+    </div>
+  </div>
+</div>
+<div className="card bg-base-100 w-100 shadow-sm">
+  <figure className="px-5 pt-5">
+    <img
+      src={products.thumbnail2}
+      alt="Shoes"
+      className="rounded-xl" />
+  </figure>
+  <div className="card-body items-center text-center">
+    <h2 className="card-title">{products.name}</h2>
+    <p>{products.description}</p>
+    <div className="card-actions">
+      <button className="btn btn-primary">{products.Button}</button>
+    </div>
+  </div>
+</div>
+<div className="card bg-base-100 w-100 shadow-sm">
+  <figure className="px-5 pt-5">
+    <img
+      src={products.thumbnail3}
+      alt="Shoes"
+      className="rounded-xl" />
+  </figure>
+  <div className="card-body items-center text-center">
+    <h2 className="card-title">{products.name}</h2>
+    <p>{products.description}</p>
+    <div className="card-actions">
+      <button className="btn btn-primary">{products.Button}</button>
+    </div>
+  </div>
+</div>
+<div className="card bg-base-100 w-100 shadow-sm">
+  <figure className="px-5 pt-5">
+    <img
+      src={products.thumbnail4}
+      alt="Shoes"
+      className="rounded-xl" />
+  </figure>
+  <div className="card-body items-center text-center">
+    <h2 className="card-title">{products.name}</h2>
+    <p>{products.description}</p>
+    <div className="card-actions">
+      <button className="btn btn-primary">{products.Button}</button>
+    </div>
+  </div>
+</div>
+<div className="card bg-base-100 w-100 shadow-sm">
+  <figure className="px-5 pt-5">
+    <img
+      src={products.images}
+      alt="Shoes"
+      className="rounded-xl" />
+  </figure>
+  <div className="card-body items-center text-center">
+    <h2 className="card-title">{products.name}</h2>
+    <p>{products.description}</p>
     <div className="card-actions">
       <button className="btn btn-primary">{products.Button}</button>
     </div>
