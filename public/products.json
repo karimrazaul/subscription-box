@@ -3,6 +3,9 @@
     "id": 1,
     "name": "GlowCrate",
     "thumbnail": "https://i.ibb.co.com/q3TtnMxZ/pexels-vie-studio-6167444.jpg",
+    "thumbnail2": "https://i.ibb.co.com/q3TtnMxZ/pexels-vie-studio-6167444.jpg",
+    "thumbnail3": "https://i.ibb.co.com/q3TtnMxZ/pexels-vie-studio-6167444.jpg",
+    "thumbnail4": "https://i.ibb.co.com/q3TtnMxZ/pexels-vie-studio-6167444.jpg",
     "banner": "https://i.ibb.co.com/HL2xbGy0/pexels-suzyhazelwood-1202961.jpg",
     "images": 
       "https://i.ibb.co.com/fYh3zwWn/pexels-rdne-7755138.jpg",
@@ -11,6 +14,7 @@
     "description": "A luxurious box of handpicked beauty essentials delivered straight to your door.",
     "tech_category": "Skincare",
     "features": ["Cruelty-Free Products", "Travel Size Included", "Exclusive Brand Collaborations"],
+    "Button": "View Details",
     "subscription_benefits": ["Free shipping", "Early access to new launches", "Points on every purchase"],
     "rating": 4.7,
     "number_of_reviews": 412
@@ -19,6 +23,9 @@
     "id": 2,
     "name": "LuxeBloom Box",
     "thumbnail": "https://i.ibb.co.com/cSB5cC4G/pexels-cristian-rojas-7615869.jpg",
+    "thumbnail2": "https://i.ibb.co.com/cSB5cC4G/pexels-cristian-rojas-7615869.jpg",
+    "thumbnail3": "https://i.ibb.co.com/cSB5cC4G/pexels-cristian-rojas-7615869.jpg",
+    "thumbnail4": "https://i.ibb.co.com/cSB5cC4G/pexels-cristian-rojas-7615869.jpg",
     "banner": "https://i.ibb.co.com/dsfqhZV9/pexels-karolina-grabowska-4938511.jpg",
     "images": 
       "https://i.ibb.co.com/LsPPdB4/pexels-alesiakozik-7795394.jpg",
@@ -27,6 +34,7 @@
     "description": "Indulge in a curated mix of clean, vegan, and cruelty-free beauty products.",
     "tech_category": "Makeup",
     "features": ["Vegan Formulas", "Dermatologist Approved", "Clean Beauty Certified"],
+    "Button": "View Details",
     "subscription_benefits": ["Surprise gift inside", "Free shipping", "Member-only discounts"],
     "rating": 4.5,
     "number_of_reviews": 288
@@ -35,6 +43,9 @@
       "id": 3,
       "name": "Serenity SkinBox",
       "thumbnail": "https://i.ibb.co.com/NdK8dTW9/pexels-alesiakozik-7797449.jpg",
+      "thumbnail2": "https://i.ibb.co.com/NdK8dTW9/pexels-alesiakozik-7797449.jpg",
+      "thumbnail3": "https://i.ibb.co.com/NdK8dTW9/pexels-alesiakozik-7797449.jpg",
+      "thumbnail4": "https://i.ibb.co.com/NdK8dTW9/pexels-alesiakozik-7797449.jpg",
       "banner": "https://i.ibb.co.com/gMxz57xF/pexels-karolina-grabowska-7588569.jpg",
       "images": 
       "https://i.ibb.co.com/zT3Pm80P/pexels-alesiakozik-7795789.jpghttps://example.com/images/glowcrate_1.jpg",
@@ -43,6 +54,7 @@
       "description": "Natural skincare products to calm and rejuvenate your skin every month.",
       "tech_category": "Skincare",
       "features": ["All-natural Ingredients", "Sustainable Packaging", "Hypoallergenic"],
+      "Button": "View Details",
       "subscription_benefits": ["10% off all purchases", "Priority support", "Bonus item every 3 months"],
       "rating": 4.6,
       "number_of_reviews": 320
@@ -51,6 +63,9 @@
       "id": 4,
       "name": "EcoGlam Kit",
       "thumbnail": "https://i.ibb.co.com/99BXf6fr/pexels-polina-kovaleva-5928025.jpg",
+      "thumbnail2": "https://i.ibb.co.com/99BXf6fr/pexels-polina-kovaleva-5928025.jpg",
+      "thumbnail3": "https://i.ibb.co.com/99BXf6fr/pexels-polina-kovaleva-5928025.jpg",
+      "thumbnail4": "https://i.ibb.co.com/99BXf6fr/pexels-polina-kovaleva-5928025.jpg",
       "banner": "https://i.ibb.co.com/whV6gMbW/pexels-roman-odintsov-7691115-1.jpg",
       "images": 
       "https://i.ibb.co.com/5WCQQ5Gz/pexels-mart-production-7290715.jpg",
@@ -59,6 +74,7 @@
       "description": "Eco-conscious beauty essentials for the green-minded glam lover.",
       "tech_category": "Makeup",
       "features": ["Plastic-Free", "Refillable Options", "Eco-Friendly Brands"],
+      "Button": "View Details",
       "subscription_benefits": ["Free returns", "Exclusive tutorials", "Eco reward points"],
       "rating": 4.3,
       "number_of_reviews": 210
@@ -67,6 +83,9 @@
       "id": 5,
       "name": "Radiant Rituals",
       "thumbnail": "https://i.ibb.co.com/67btKPVR/pexels-polina-tankilevitch-3735650.jpg",
+      "thumbnail2": "https://i.ibb.co.com/67btKPVR/pexels-polina-tankilevitch-3735650.jpg",
+      "thumbnail3": "https://i.ibb.co.com/67btKPVR/pexels-polina-tankilevitch-3735650.jpg",
+      "thumbnail4": "https://i.ibb.co.com/67btKPVR/pexels-polina-tankilevitch-3735650.jpg",
       "banner": "https://i.ibb.co.com/prL9h4Xg/pexels-polina-kovaleva-8101552.jpg",
      "images": 
       "https://i.ibb.co.com/7dSzWbJM/pexels-suzyhazelwood-1213558.jpg",
@@ -75,6 +94,7 @@
       "description": "A deluxe skincare and wellness box to elevate your beauty rituals.",
       "tech_category": "Wellness",
       "features": ["Aromatherapy Included", "Spa-Grade Products", "Mindfulness Tools"],
+      "Button": "View Details",
       "subscription_benefits": ["Meditation access", "Wellness guide eBook", "Free shipping"],
       "rating": 4.8,
       "number_of_reviews": 452
@@ -83,6 +103,9 @@
       "id": 6,
       "name": "GlowNest",
       "thumbnail": "https://i.ibb.co.com/G3VfzpQm/pexels-polina-kovaleva-8100787.jpg",
+      "thumbnail2": "https://i.ibb.co.com/G3VfzpQm/pexels-polina-kovaleva-8100787.jpg",
+      "thumbnail3": "https://i.ibb.co.com/G3VfzpQm/pexels-polina-kovaleva-8100787.jpg",
+      "thumbnail4": "https://i.ibb.co.com/G3VfzpQm/pexels-polina-kovaleva-8100787.jpg",
       "banner": "https://i.ibb.co.com/8D6jkB4Z/pexels-cristian-rojas-7615805.jpg",
       "images": 
       "https://i.ibb.co.com/rf3x6wfL/pexels-rethaferguson-3059608.jpg",
@@ -91,6 +114,7 @@
       "description": "Discover trending skincare items from global luxury brands.",
       "tech_category": "Skincare",
       "features": ["International Brands", "Exclusive Drops", "Hydration Boosters"],
+      "Button": "View Details",
       "subscription_benefits": ["Points for reviews", "Birthday gift", "Early restock access"],
       "rating": 4.4,
       "number_of_reviews": 378
@@ -98,8 +122,11 @@
     {
       "id": 7,
       "name": "FreshFace Vault",
-      "thumbnail": "https://i.ibb.co.com/zVwQzJcj/pexels-cottonbro-7428098.jpg",
-      "banner": "https://example.com/banners/freshface_vault.jpg",
+      "thumbnail": "https://i.ibb.co.com/69xc4qy/pexels-meruyert-gonullu-7500236.jpg",
+      "thumbnail2": "https://i.ibb.co.com/69xc4qy/pexels-meruyert-gonullu-7500236.jpg",
+      "thumbnail3": "https://i.ibb.co.com/69xc4qy/pexels-meruyert-gonullu-7500236.jpg",
+      "thumbnail4": "https://i.ibb.co.com/69xc4qy/pexels-meruyert-gonullu-7500236.jpg",
+      "banner":"https://i.ibb.co.com/69xc4qy/pexels-meruyert-gonullu-7500236.jpg",
       "images": 
       "https://i.ibb.co.com/69xc4qy/pexels-meruyert-gonullu-7500236.jpg",
       "frequency": "Monthly",
@@ -107,6 +134,7 @@
       "description": "Monthly essentials to keep your skin clean, hydrated, and glowing.",
       "tech_category": "Skincare",
       "features": ["Minimalist Skincare", "Non-comedogenic", "Dermatologist Tested"],
+      "Button": "View Details",
       "subscription_benefits": ["Loyalty points", "Product sneak peeks", "Free samples"],
       "rating": 4.2,
       "number_of_reviews": 275
@@ -115,6 +143,9 @@
       "id": 8,
       "name": "Beauty Bloom",
       "thumbnail": "https://i.ibb.co.com/rKDTbWsK/pexels-cottonbro-7440054.jpg",
+      "thumbnail2": "https://i.ibb.co.com/rKDTbWsK/pexels-cottonbro-7440054.jpg",
+      "thumbnail3": "https://i.ibb.co.com/rKDTbWsK/pexels-cottonbro-7440054.jpg",
+      "thumbnail4": "https://i.ibb.co.com/rKDTbWsK/pexels-cottonbro-7440054.jpg",
       "banner": "https://i.ibb.co.com/whV6gMbW/pexels-roman-odintsov-7691115-1.jpg",
       "images": 
       "https://i.ibb.co.com/HD5PrvKv/pexels-delbeautybox-211032-853427.jpg",
@@ -123,6 +154,7 @@
       "description": "A seasonal bouquet of clean beauty items and botanical treatments.",
       "tech_category": "Makeup",
       "features": ["Herbal Ingredients", "Botanical Scents", "Seasonally Curated"],
+      "Button": "View Details",
       "subscription_benefits": ["Seasonal bonuses", "Free e-magazine", "Plant a tree program"],
       "rating": 4.6,
       "number_of_reviews": 190
@@ -131,6 +163,9 @@
       "id": 9,
       "name": "ChicSkin Box",
       "thumbnail": "https://i.ibb.co.com/rfdjM4t8/pexels-alesiakozik-7795789.jpg",
+      "thumbnail2": "https://i.ibb.co.com/rfdjM4t8/pexels-alesiakozik-7795789.jpg",
+      "thumbnail3": "https://i.ibb.co.com/rfdjM4t8/pexels-alesiakozik-7795789.jpg",
+      "thumbnail4": "https://i.ibb.co.com/rfdjM4t8/pexels-alesiakozik-7795789.jpg",
       "banner": "https://i.ibb.co.com/pBQ7c0Cq/pexels-karolina-grabowska-4938191.jpg",
      "images": 
       "https://i.ibb.co.com/BK2G9Ykw/pexels-staci-323749-915160.jpg",
@@ -139,6 +174,7 @@
       "description": "Premium skincare with a modern twist, curated by top estheticians.",
       "tech_category": "Skincare",
       "features": ["Esthetician Recommended", "Brightening Focus", "Gentle Formulas"],
+      "Button": "View Details",
       "subscription_benefits": ["Free tools included", "Video tutorials", "Monthly skincare quiz"],
       "rating": 4.7,
       "number_of_reviews": 342
@@ -147,6 +183,9 @@
       "id": 10,
       "name": "Lush Looks Club",
       "thumbnail": "https://i.ibb.co.com/S4k53nCR/pexels-polina-kovaleva-5420466.jpg",
+      "thumbnail2": "https://i.ibb.co.com/S4k53nCR/pexels-polina-kovaleva-5420466.jpg",
+      "thumbnail3": "https://i.ibb.co.com/S4k53nCR/pexels-polina-kovaleva-5420466.jpg",
+      "thumbnail4": "https://i.ibb.co.com/S4k53nCR/pexels-polina-kovaleva-5420466.jpg",
       "banner": "https://i.ibb.co.com/C3QHNtx2/pexels-polina-kovaleva-8101525.jpg",
       "images": 
       "https://i.ibb.co.com/YBFfhKCj/pexels-rdne-6724476.jpg",
@@ -155,6 +194,7 @@
       "description": "A luxury mix of cosmetics for your eyes, lips, and cheeks.",
       "tech_category": "Makeup",
       "features": ["Celebrity-Inspired Looks", "Full-Size Products", "Trendy Shades"],
+      "Button": "View Details",
       "subscription_benefits": ["Get featured on our socials", "VIP shades access", "Free shipping"],
       "rating": 4.5,
       "number_of_reviews": 198
@@ -163,6 +203,9 @@
       "id": 11,
       "name": "WellNest Beauty",
       "thumbnail": "https://i.ibb.co.com/pBQ7c0Cq/pexels-karolina-grabowska-4938191.jpg",
+      "thumbnail2": "https://i.ibb.co.com/pBQ7c0Cq/pexels-karolina-grabowska-4938191.jpg",
+      "thumbnail3": "https://i.ibb.co.com/pBQ7c0Cq/pexels-karolina-grabowska-4938191.jpg",
+      "thumbnail4": "https://i.ibb.co.com/pBQ7c0Cq/pexels-karolina-grabowska-4938191.jpg",
       "banner": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
       "images": 
       "https://i.ibb.co.com/PvkkFPHB/pexels-polina-kovaleva-5928039.jpg",
@@ -171,6 +214,7 @@
       "description": "Holistic beauty essentials to nourish your skin, body, and soul.",
       "tech_category": "Wellness",
       "features": ["Herbal Remedies", "Sustainable Brands", "Holistic Experts"],
+      "Button": "View Details",
       "subscription_benefits": ["Virtual wellness events", "Mind-body journal", "Discounts on retreats"],
       "rating": 4.9,
       "number_of_reviews": 499
@@ -179,6 +223,9 @@
       "id": 12,
       "name": "Glow & Go Kit",
       "thumbnail": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
+      "thumbnail2": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
+      "thumbnail3": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
+      "thumbnail4": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
       "banner": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
       "images": 
       "https://i.ibb.co.com/wFS5FzsY/pexels-natalia-hawthorne-2149934-3785147.jpg",
@@ -187,6 +234,7 @@
       "description": "Portable beauty picks for people on the go—stay glowing anywhere.",
       "tech_category": "Makeup",
       "features": ["Travel-Friendly", "Quick-Use Items", "Long-Lasting"],
+      "Button": "View Details",
       "subscription_benefits": ["Airport-safe products", "Mini bag included", "Makeup hacks newsletter"],
       "rating": 4.4,
       "number_of_reviews": 260
