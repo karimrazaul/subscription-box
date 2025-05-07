@@ -8,6 +8,7 @@ import Categorie from "../pages/Categorie";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
 import AuthLayout from "../layouts/AuthLayout";
+import ProductDetails from "../pages/ProductDetails";
 
 const router= createBrowserRouter(
   [
@@ -43,8 +44,9 @@ const router= createBrowserRouter(
       ]
     },
     {
-      path:"/subscription",
-      element:<h2> Subscription</h2>,
+      path:"/product-details/:id",
+      element:<ProductDetails></ProductDetails>,
+      loader: () => fetch('/products.json'),
     },
     {
       path:"/*",

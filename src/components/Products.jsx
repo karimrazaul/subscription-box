@@ -22,7 +22,9 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
+    <Link to={`/product-details/${products.id}`}>
       <button className="btn btn-primary">{products.Button}</button>
+      </Link>
     </div>
   </div>
 </div>
@@ -37,7 +39,9 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
+    <Link to={`/product-details/${products.id}`}>
       <button className="btn btn-primary">{products.Button}</button>
+      </Link>
     </div>
   </div>
 </div>
@@ -52,7 +56,9 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
+    <Link to={`/product-details/${products.id}`}>
       <button className="btn btn-primary">{products.Button}</button>
+      </Link>
     </div>
   </div>
 </div>
@@ -67,7 +73,9 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
+    <Link to={`/product-details/${products.id}`}>
       <button className="btn btn-primary">{products.Button}</button>
+      </Link>
     </div>
   </div>
 </div>
@@ -82,7 +90,9 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
+    <Link to={`/product-details/${products.id}`}>
       <button className="btn btn-primary">{products.Button}</button>
+      </Link>
     </div>
   </div>
 </div>
@@ -97,7 +107,7 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
-      <Link to={``}>
+      <Link to={`/product-details/${products.id}`}>
       <button className="btn btn-primary">{products.Button}</button>
       </Link>
     </div>
