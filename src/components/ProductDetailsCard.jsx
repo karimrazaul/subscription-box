@@ -4,7 +4,7 @@ import { BsEyeFill } from "react-icons/bs";
 import { Link } from 'react-router';
 
 const ProductDetailsCard = ({products}) => {
-  console.log(products)
+  // console.log(products)
   return (
     <div className=''>
       <div className="hero bg-base-200 py-7 ">

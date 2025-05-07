@@ -1,15 +1,26 @@
 import React, { use } from 'react';
 import { Link } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
+import { useState } from 'react';
 
 const Register = () => {
+  
   const {createUser, setUser}= use(AuthContext)
+  const [nameError, setNameError]= useState("");
 
   const handleRegister=(e)=>{
+
+    
     e.preventDefault()
     console.log(e.target)
     const form = e.target;
     const name = form.name.value;
+    if(name.length < 5){
+      setNameError('Name should be more then 5 character')
+      return;
+    }else{
+      setNameError("")
+    }
     const photo = form.photo.value;
     const email = form.email.value;
     const password = form.password.value;
@@ -39,6 +50,8 @@ const Register = () => {
 
           <label className="label">Name</label>
           <input name='name' type="text" className="input" placeholder="Name" required/>
+
+          {nameError && <p className='text-red-500 font-bold'>{nameError}</p>}
 
           <label className="label">Photo URL</label>
           <input name='photo' type="text" className="input" placeholder="Photo URL" required/>

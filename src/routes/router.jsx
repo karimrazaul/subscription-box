@@ -9,48 +9,51 @@ import Login from "../pages/Login";
 import Register from "../pages/Register";
 import AuthLayout from "../layouts/AuthLayout";
 import ProductDetails from "../pages/ProductDetails";
+import PrivateRoute from "../Provider/PrivateRoute";
 
-const router= createBrowserRouter(
+const router = createBrowserRouter(
   [
     {
-      path:"/",
-      element:<HomeLayout></HomeLayout>,
-      children:[
+      path: "/",
+      element: <HomeLayout></HomeLayout>,
+      children: [
         {
-          path:"/",
-          element:<Home></Home>,
+          path: "/",
+          element: <Home></Home>,
         },
         {
-          path:"/category/:id",
-          element:<Categorie></Categorie>,
-          loader: ()=> fetch('/products.json'),
+          path: "/category/:id",
+          element: <Categorie></Categorie>,
+          loader: () => fetch('/products.json'),
         },
-        
+
       ]
     },
-   
+
     {
-      path:"/auth",
+      path: "/auth",
       element: <AuthLayout></AuthLayout>,
-      children:[
+      children: [
         {
-          path:"/auth/login",
-          element:<Login></Login>,
+          path: "/auth/login",
+          element: <Login></Login>,
         },
         {
-          path:"/auth/register",
+          path: "/auth/register",
           element: <Register></Register>
         },
       ]
     },
     {
-      path:"/product-details/:id",
-      element:<ProductDetails></ProductDetails>,
+      path: "/product-details/:id",
+      element: (<PrivateRoute>
+        <ProductDetails></ProductDetails>
+      </PrivateRoute>),
       loader: () => fetch('/products.json'),
     },
     {
-      path:"/*",
-      element:<h2>Error 404</h2>,
+      path: "/*",
+      element: <h2>Error 404</h2>,
     },
   ]
 )
