@@ -5,6 +5,9 @@ import HomeLayout from "../layouts/HomeLayout";
 import Home from "../pages/Home";
 import Categories from "../components/Categories";
 import Categorie from "../pages/Categorie";
+import Login from "../pages/Login";
+import Register from "../pages/Register";
+import AuthLayout from "../layouts/AuthLayout";
 
 const router= createBrowserRouter(
   [
@@ -27,7 +30,17 @@ const router= createBrowserRouter(
    
     {
       path:"/auth",
-      element:<h2> Authentication</h2>,
+      element: <AuthLayout></AuthLayout>,
+      children:[
+        {
+          path:"/auth/login",
+          element:<Login></Login>,
+        },
+        {
+          path:"/auth/register",
+          element: <Register></Register>
+        },
+      ]
     },
     {
       path:"/subscription",

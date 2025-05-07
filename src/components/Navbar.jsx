@@ -1,5 +1,5 @@
 import React from 'react';
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 import { PiUserCircleFill } from "react-icons/pi";
 
 const Navbar = () => {
@@ -30,7 +30,7 @@ const Navbar = () => {
       </div>
       <div className="navbar-end gap-3">
       <PiUserCircleFill size={35} />
-        <a className="btn">Login</a>
+        <Link to={'/auth/login'} className="btn">Login</Link>
       </div>
     </div>
   );
