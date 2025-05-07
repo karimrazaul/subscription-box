@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const Products = ({products}) => {
   return (
@@ -96,7 +97,9 @@ const Products = ({products}) => {
     <h2 className="card-title">{products.name}</h2>
     <p>{products.description}</p>
     <div className="card-actions">
+      <Link to={``}>
       <button className="btn btn-primary">{products.Button}</button>
+      </Link>
     </div>
   </div>
 </div>

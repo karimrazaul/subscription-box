@@ -1,15 +1,26 @@
-import React from 'react';
+import React, { use } from 'react';
 import { Link, NavLink } from 'react-router';
 import { PiUserCircleFill } from "react-icons/pi";
+import { AuthContext } from '../Provider/AuthProvider';
 
 const Navbar = () => {
+  const {user, logOut} = use(AuthContext)
   const links = <>
     <li><NavLink to={'/'}>Home</NavLink></li>
     <li><NavLink to={'/my-profile'}>My-Profile</NavLink></li>
     
   </>
+  const handleLogOut=()=>{
+    console.log('user try to logout')
+    logOut().then(() => {
+     alert('You Logged Out Successfully')
+    }).catch((error) => {
+      console.log(error)
+    });
+  }
   return (
     <div className="navbar bg-purple-600 shadow-sm w-11/12 mx-auto">
+      <div className=''>{user && user.email}</div>
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -30,7 +41,10 @@ const Navbar = () => {
       </div>
       <div className="navbar-end gap-3">
       <PiUserCircleFill size={35} />
-        <Link to={'/auth/login'} className="btn">Login</Link>
+      {
+        user ? <button onClick={handleLogOut} className='btn'>LogOut</button> :   <Link to={'/auth/login'} className="btn">Login</Link> 
+      }
+      
       </div>
     </div>
   );
