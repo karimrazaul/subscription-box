@@ -10,6 +10,7 @@ import Register from "../pages/Register";
 import AuthLayout from "../layouts/AuthLayout";
 import ProductDetails from "../pages/ProductDetails";
 import PrivateRoute from "../Provider/PrivateRoute";
+import Loading from "../pages/Loading";
 
 const router = createBrowserRouter(
   [
@@ -25,6 +26,7 @@ const router = createBrowserRouter(
           path: "/category/:id",
           element: <Categorie></Categorie>,
           loader: () => fetch('/products.json'),
+          hydrateFallbackElement: <Loading></Loading>,
         },
 
       ]
@@ -50,6 +52,7 @@ const router = createBrowserRouter(
         <ProductDetails></ProductDetails>
       </PrivateRoute>),
       loader: () => fetch('/products.json'),
+      hydrateFallbackElement: <Loading></Loading>,
     },
     {
       path: "/*",

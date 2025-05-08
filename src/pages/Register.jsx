@@ -2,11 +2,13 @@ import React, { use } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 import { useState } from 'react';
+import { FaEye } from "react-icons/fa";
 
 const Register = () => {
   
   const {createUser, setUser, updateUser}= use(AuthContext)
   const [nameError, setNameError]= useState("");
+  const[showPassword, setShowPassword]= useState(false)
 
   const navigate = useNavigate()
 
@@ -72,7 +74,15 @@ const Register = () => {
           <input name='email' type="email" className="input" placeholder="Email" required/>
 
           <label className="label">Password</label>
-          <input name='password' type="password" className="input" placeholder="Password"required />
+
+         <div className='relative '>
+         <input name='password'
+          type={showPassword ? 'text' : 'password'} 
+          className="input" placeholder="Password"required />
+         <button
+         onClick={()=>{setShowPassword(!showPassword)}}
+          className='absolute btn btn-xs top-2 right-6'><FaEye /></button>
+         </div>
 
           <button type='submit' className="btn btn-neutral mt-4">Register</button>
           <p className='font-semibold text-center pt-4'>Already Have An Account?{" "}  <Link className='text-blue-500 underline'  to={'/auth/login'}>Login</Link></p>

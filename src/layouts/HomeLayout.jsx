@@ -1,12 +1,16 @@
 import React from 'react';
-import { Outlet } from 'react-router';
+import { Outlet, useNavigation } from 'react-router';
 import Navbar from '../components/Navbar';
 import LeftAside from '../components/homeLayout/LeftAside';
 
 import RightAside from '../components/homeLayout/RightAside';
 import Banner from '../components/homeLayout/Banner';
+import Loading from '../pages/Loading';
 
 const HomeLayout = () => {
+
+  const {state}=useNavigation()
+
   return (
     <div className='bg-pink-300'>
       <header>
@@ -20,7 +24,8 @@ const HomeLayout = () => {
           <LeftAside></LeftAside>
         </aside>
         <section className='main col-span-8'>
-          <Outlet></Outlet>
+          { state == 'loading' ? <Loading/> :  <Outlet></Outlet>}
+         
         </section>
         <aside className='col-span-2'>
           <RightAside></RightAside>

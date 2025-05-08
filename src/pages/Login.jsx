@@ -2,11 +2,14 @@ import React, { use, useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 import { useNavigate } from 'react-router';
+import { FaEye } from "react-icons/fa";
 
 const Login = () => {
   const [error, setError] =useState("");
 
   const {signIn}= use(AuthContext)
+
+  const [show, setShow]=useState(false)
 
   const location=useLocation()
   const navigate = useNavigate()
@@ -41,11 +44,22 @@ const Login = () => {
       <form onSubmit={handleLogin} className="card-body">
         <fieldset className="fieldset">
           {/* email */}
+
           <label className="label">Email</label>
           <input name='email' type="email" className="input" required placeholder="Email" />
           {/* password */}
+
           <label className="label">Password</label>
-          <input name='password'required type="password" className="input" placeholder="Password" />
+
+          <div className='relative'>
+          <input name='password'required 
+           type={show ? 'text' : 'password'} 
+           className="input" placeholder="Password" />
+          <button 
+           onClick={()=>{setShow(!show)}}
+           className='absolute btn btn-xs top-2 right-6'><FaEye /></button>
+          </div>
+
           <div><a className="link link-hover">Forgot password?</a></div>
           
             {error && <p className='text-red-500 font-bold'>Error</p> }
