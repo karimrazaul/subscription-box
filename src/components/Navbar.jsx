@@ -2,6 +2,7 @@ import React, { use } from 'react';
 import { Link, NavLink } from 'react-router';
 import { PiUserCircleFill } from "react-icons/pi";
 import { AuthContext } from '../Provider/AuthProvider';
+import icon from "../assets/icons8-user-100 (1).png"
 
 const Navbar = () => {
   const {user, logOut} = use(AuthContext)
@@ -40,7 +41,8 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end gap-3">
-      <PiUserCircleFill size={35} />
+      <img className='w-10 rounded-full' src={`${user ? user.photoURL 
+          : icon}`} alt="" />
       {
         user ? <button onClick={handleLogOut} className='btn'>LogOut</button> :   <Link to={'/auth/login'} className="btn">Login</Link> 
       }
