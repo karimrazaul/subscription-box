@@ -218,10 +218,10 @@
       "subscription_benefits": ["Virtual wellness events", "Mind-body journal", "Discounts on retreats"],
       "rating": 4.9,
       "number_of_reviews": 499
-    },
+    }, 
     {
       "id": 12,
-      "name": "Glow & Go Kit",
+      "name": "Glow& Go Kit",
       "thumbnail": "https://i.ibb.co.com/9HL3JPnH/pexels-polina-kovaleva-8101512.jpg",
       "thumbnail2": "https://i.ibb.co.com/v4FYPSB9/pexels-valeri-mak-2319397-3989394.jpg",
       "thumbnail3": "https://i.ibb.co.com/v4FYPSB9/pexels-valeri-mak-2319397-3989394.jpg",

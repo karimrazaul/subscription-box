@@ -10,7 +10,7 @@ const ProductDetailsCard = ({products}) => {
       <div className="hero bg-base-200 py-7 ">
   <div className="hero-content flex-col lg:flex-row">
     <img 
-      src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+      src={products.images}
       className=" rounded-lg shadow-2xl w-full h-[400px]"
     />
     <div>
@@ -32,8 +32,8 @@ const ProductDetailsCard = ({products}) => {
     </div>
   </div>
 </div>
-        <div className='flex items-center justify-center pb-10'>
-        <Link className='btn' to={`/category/${products.id}`}>Back To Category</Link>
+        <div className='flex items-center justify-center pb-20 mt-10'>
+        <Link className='btn text-xl' to={`/category/${products.id}`}>Back To Subscription Plan</Link>
         </div>
     </div>
   );

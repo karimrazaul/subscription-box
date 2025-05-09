@@ -67,14 +67,17 @@ const Login = () => {
         <fieldset className="fieldset">
           {/* email */}
 
-          <label className="label">Email</label>
+          <label className="label text-xs font-bold">Email</label>
           <input name='email' ref={emailRef} type="email" className="input" required placeholder="Email" />
           {/* password */}
 
-          <label className="label">Password</label>
+          <label className="label text-xs font-bold">Password</label>
 
           <div className='relative'>
           <input name='password'required 
+           minlength="8"
+           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+           title="Must be more than 8 characters, including number, lowercase letter, uppercase letter"
            type={show ? 'text' : 'password'} 
            className="input" placeholder="Password" />
           <button 
@@ -82,12 +85,12 @@ const Login = () => {
            className='absolute btn btn-xs top-2 right-6'><FaEye /></button>
           </div>
 
-          <div onClick={handleForgetPassword}><a className="link link-hover">Forgot password?</a></div>
+          <div onClick={handleForgetPassword}><a className="link link-hover text-xs font-bold">Forgot password?</a></div>
           
-            {error && <p className='text-red-500 font-bold'>Error</p> }
+            {error && <p className='text-red-500 font-bold text-xl'>Please Register</p> }
 
-          <button type='submit' className="btn btn-neutral mt-4">Login</button>
-          <p className='font-semibold text-center pt-4'>Don't Have An Account?{" "}  <Link className='text-blue-500 underline' to={'/auth/register'}>Register</Link></p>
+          <button type='submit' className="btn btn-neutral mt-4 text-xl">Login</button>
+          <p className='font-semibold text-center text-xs font-bold pt-4'>Don't Have An Account?{" "}  <Link className='text-blue-500 underline text-xl' to={'/auth/register'}>Register</Link></p>
         </fieldset>
       </form>
     </div>

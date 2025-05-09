@@ -4,7 +4,11 @@ import { AuthContext } from '../Provider/AuthProvider';
 import { useState } from 'react';
 import { FaEye } from "react-icons/fa";
 
+
+
+
 const Register = () => {
+  
   
   const {createUser, setUser, updateUser}= use(AuthContext)
   const [nameError, setNameError]= useState("");
@@ -49,6 +53,7 @@ const Register = () => {
       const errorCode = error.code;
       const errorMessage = error.message;
       alert(errorMessage)
+     
       // ..
       
     });
@@ -62,21 +67,24 @@ const Register = () => {
       <form onSubmit={handleRegister} className="card-body">
         <fieldset className="fieldset">
 
-          <label className="label">Name</label>
+          <label className="label text-xs font-bold">Name</label>
           <input name='name' type="text" className="input" placeholder="Name" required/>
 
           {nameError && <p className='text-red-500 font-bold'>{nameError}</p>}
 
-          <label className="label">Photo URL</label>
+          <label className="label text-xs font-bold">Photo URL</label>
           <input name='photo' type="text" className="input" placeholder="Photo URL" required/>
 
-          <label className="label">Email</label>
+          <label className="label text-xs font-bold">Email</label>
           <input name='email' type="email" className="input" placeholder="Email" required/>
 
-          <label className="label">Password</label>
+          <label className="label text-xs font-bold">Password</label>
 
          <div className='relative '>
          <input name='password'
+          minlength="8"
+          pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+          title="Must be more than 8 characters, including number, lowercase letter, uppercase letter"
           type={showPassword ? 'text' : 'password'} 
           className="input" placeholder="Password"required />
          <button
@@ -84,8 +92,8 @@ const Register = () => {
           className='absolute btn btn-xs top-2 right-6'><FaEye /></button>
          </div>
 
-          <button type='submit' className="btn btn-neutral mt-4">Register</button>
-          <p className='font-semibold text-center pt-4'>Already Have An Account?{" "}  <Link className='text-blue-500 underline'  to={'/auth/login'}>Login</Link></p>
+          <button type='submit' className="btn btn-neutral mt-4 text-xl font-bold">Register</button>
+          <p className='font-semibold text-center pt-4 text-xs font-bold'>Already Have An Account?{" "}  <Link className='text-blue-500 underline text-xl font-bold'  to={'/auth/login'}>Login</Link></p>
         </fieldset>
       </form>
     </div>

@@ -7,8 +7,10 @@ import icon from "../assets/icons8-user-100 (1).png"
 const Navbar = () => {
   const {user, logOut} = use(AuthContext)
   const links = <>
-    <li><NavLink to={'/'}>Home</NavLink></li>
-    <li><NavLink to={'/my-profile'}>My-Profile</NavLink></li>
+    <li className='font-bold'><NavLink to={'/'}>Home</NavLink></li>
+    <li className='font-bold'><NavLink to={'/myprofile'}>MyProfile</NavLink></li>
+    <li className='font-bold'><NavLink to={'/about'}>About</NavLink></li>
+    <li className='font-bold'><NavLink to={'/success'}>Success</NavLink></li>
     
   </>
   const handleLogOut=()=>{
@@ -20,7 +22,7 @@ const Navbar = () => {
     });
   }
   return (
-    <div className="navbar bg-purple-600 shadow-sm w-11/12 mx-auto">
+    <div className="navbar bg-purple-600  shadow-sm mt-3 mx-auto">
       <div className=''>{user && user.email}</div>
       <div className="navbar-start">
         <div className="dropdown">
@@ -33,7 +35,7 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <a className=" text-3xl font-bold">Style Corner</a>
+        <a className=" text-4xl font-bold">Glow<span className='text-amber-500'>Crate</span></a>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">

@@ -1,21 +1,22 @@
 import React from 'react';
 import { SiFacebook } from "react-icons/si";
-import { GrInstagram } from "react-icons/gr";
 import { FaXTwitter } from "react-icons/fa6";
 import { IoLogoYoutube } from "react-icons/io";
+import { FaLinkedin } from "react-icons/fa";
 
 
 const FindUs = () => {
   return (
     <div>
-      <h2 className='font-bold mb-5'>Find Us On</h2>
+      <h2 className='font-bold text-xl mb-5'>Find Us On</h2>
       <div className=''>
-      <div className="join join-vertical w-full ">
-  <button className="btn  join-item"><SiFacebook /> Facebook</button>
-  <button className="btn join-item"><GrInstagram /> Instagram</button>
-  <button className="btn join-item"><FaXTwitter />
-  Twitter</button>
-  <button className="btn join-item"><IoLogoYoutube /> YouTube</button>
+      <div className="join join-vertical  gap-4">
+  
+  <a className='flex gap-2 text-l font-bold items-center' href="https://www.facebook.com/razaul.karim.9809/"><SiFacebook /> Facebook</a>
+  <a className='flex gap-2 text-l font-bold items-center' href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit"><FaLinkedin />Linkedin</a>
+  <a  className='flex gap-2 text-l font-bold items-center' href="https://x.com/RazaulKarim2410"><FaXTwitter />
+  Twitter</a>
+  <a className='flex gap-2 text-l font-bold items-center' href="https://www.youtube.com/@Farzankarim-sd7lu"><IoLogoYoutube /> YouTube</a>
 </div>
       </div>
     </div>

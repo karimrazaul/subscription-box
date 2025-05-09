@@ -6,7 +6,7 @@ import image4 from '../../assets/pexels-jhong-pascua-1062908-3018845.jpg'
 
 const Banner = () => {
   return (
-    <div className="carousel  py-10 w-11/12 mx-auto items-center flex">
+    <div className="carousel  pt-10 w-11/12 mx-auto items-center flex">
   <div id="slide1" className="carousel-item relative w-full">
     <img
       src={image}
@@ -43,7 +43,9 @@ const Banner = () => {
       <a href="#slide1" className="btn btn-circle">❯</a>
     </div>
   </div>
+  
 </div>
+
   );
 };
 

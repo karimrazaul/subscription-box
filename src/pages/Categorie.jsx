@@ -16,7 +16,8 @@ const Categorie = () => {
   },[data,id])
   return (
     <div>
-      <h2 className='font-bold mb-5'>Total<span>{categorie.length}</span> Found</h2>
+      
+      <h2 className='font-bold text-purple-950  text-center text-4xl my-10'>Exclusive Package For YOU </h2>
       <div className='grid grid-cols-1 gap-5'>
         {
           categorie.map(products=><Products key={products.id} products={products}></Products>)

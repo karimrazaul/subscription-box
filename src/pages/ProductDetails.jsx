@@ -21,7 +21,7 @@ const ProductDetails = () => {
       </header>
       <main className='w-11/12 mx-auto'>
         <section>
-          <h2 className='font-bold text-4xl text-center pt-10'>Product Details</h2>
+          <h2 className='font-bold text-purple-950 text-4xl text-center pt-10'>Product Details</h2>
           <ProductDetailsCard products={products}></ProductDetailsCard>
         </section>
       </main>
