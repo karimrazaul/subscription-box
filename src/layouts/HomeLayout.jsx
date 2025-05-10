@@ -9,13 +9,18 @@ import Loading from '../pages/Loading';
 import Middle from '../components/Middle';
 import Footer from '../components/Footer';
 import Subscription from '../components/homeLayout/Subscription';
+import { Helmet } from 'react-helmet-async';
 
 const HomeLayout = () => {
 
   const {state}=useNavigation()
 
   return (
+    
     <div className='bg-pink-300'>
+      <Helmet>
+        <title>Home</title>
+      </Helmet>
       <header>
       <Navbar></Navbar>
       <Banner></Banner>
