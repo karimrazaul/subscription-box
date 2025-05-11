@@ -1,7 +1,6 @@
 import React, { useRef, useState, useContext } from 'react';
-import { Link, useLocation } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
-import { useNavigate } from 'react-router';
 import { FaEye } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { getAuth, sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup } from 'firebase/auth';
@@ -14,11 +13,10 @@ const Login = () => {
   const [error, setError] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
   const [show, setShow] = useState(false);
-  
+
   const { signIn, setUser } = useContext(AuthContext);
 
   const emailRef = useRef();
-
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -31,10 +29,11 @@ const Login = () => {
     signIn(email, password)
       .then((result) => {
         const user = result.user;
+        setUser(user);
         navigate(location.state?.from || "/");
       })
       .catch((error) => {
-        setError(error.code);
+        setError(error.code || "Login failed. Please try again.");
       });
   };
 
@@ -49,7 +48,7 @@ const Login = () => {
 
     sendPasswordResetEmail(auth, email)
       .then(() => {
-        alert('A password reset email is sent. Please check your email.');
+        alert('A password reset email has been sent. Please check your inbox.');
       })
       .catch((error) => {
         setErrorMessage(error.message);
@@ -71,7 +70,7 @@ const Login = () => {
 
   return (
     <div className='flex justify-center min-h-screen items-center'>
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
+      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5 px-6">
         <h2 className='text-2xl font-semibold text-center'>Login to Your Account</h2>
         <form onSubmit={handleLogin} className="card-body">
           <fieldset className="fieldset">
@@ -81,7 +80,7 @@ const Login = () => {
               name='email'
               ref={emailRef}
               type="email"
-              className="input"
+              className="input input-bordered w-full"
               required
               placeholder="Email"
             />
@@ -93,16 +92,17 @@ const Login = () => {
                 name='password'
                 required
                 minLength="8"
-                pattern="(?=.*\\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
                 title="Must contain at least one number, one uppercase and lowercase letter, and at least 8 characters."
                 type={show ? 'text' : 'password'}
-                className="input"
+                className="input input-bordered w-full"
                 placeholder="Password"
               />
               <button
                 type="button"
                 onClick={() => setShow(!show)}
-                className='absolute btn btn-xs top-2 right-6'
+                className='absolute btn btn-xs top-2 right-2'
+                title={show ? "Hide password" : "Show password"}
               >
                 <FaEye />
               </button>
@@ -121,13 +121,13 @@ const Login = () => {
             {errorMessage && <p className='text-red-500 font-bold text-sm mt-2'>{errorMessage}</p>}
 
             {/* Submit Button */}
-            <button type='submit' className="btn btn-neutral mt-4 text-xl">Login</button>
+            <button type='submit' className="btn btn-neutral mt-4 text-xl font-bold">Login</button>
 
             {/* Google Sign-In Button */}
             <button 
               type='button' 
               onClick={handleGoogleSignIn} 
-              className="btn mt-4 text-xl font-bold flex items-center gap-2"
+              className="btn mt-4 text-xl font-bold flex items-center gap-2 justify-center"
             >
               <FcGoogle /> Sign in with Google
             </button>

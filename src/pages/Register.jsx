@@ -14,9 +14,7 @@ const Register = () => {
   const [showPassword, setShowPassword] = useState(false);
 
   const { createUser, setUser, updateUser } = useContext(AuthContext);
-
   const navigate = useNavigate();
-
   const provider = new GoogleAuthProvider();
 
   const handleGoogleSignIn = () => {
@@ -56,7 +54,7 @@ const Register = () => {
           })
           .catch((error) => {
             console.log(error);
-            setUser(user); // Fallback to user without updated info
+            setUser(user); // fallback if update fails
           });
       })
       .catch(error => {
@@ -98,7 +96,7 @@ const Register = () => {
               <input 
                 name='password'
                 minLength="8"
-                pattern="(?=.*\\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
                 title="Must be at least 8 characters, with at least one uppercase letter, one lowercase letter, and one number."
                 type={showPassword ? 'text' : 'password'}
                 className="input"
