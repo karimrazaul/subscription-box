@@ -1,99 +1,145 @@
-import React, { use, useRef, useState } from 'react';
+import React, { useRef, useState, useContext } from 'react';
 import { Link, useLocation } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 import { useNavigate } from 'react-router';
 import { FaEye } from "react-icons/fa";
-import { getAuth, sendPasswordResetEmail } from 'firebase/auth';
+import { FcGoogle } from "react-icons/fc";
+import { getAuth, sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup } from 'firebase/auth';
 import app from '../firebase/firebase.config';
-const auth = getAuth(app)
 
+const auth = getAuth(app);
+const provider = new GoogleAuthProvider();
 
 const Login = () => {
-  const [error, setError] =useState("");
-  const [errorMessage, setErrorMessage] =useState('')
+  const [error, setError] = useState("");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [show, setShow] = useState(false);
+  
+  const { signIn, setUser } = useContext(AuthContext);
 
-  const {signIn}= use(AuthContext)
+  const emailRef = useRef();
 
-  const [show, setShow]=useState(false)
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  const emailRef =useRef()
-
-  const location=useLocation()
-  const navigate = useNavigate()
-  console.log(location)
-
-  const handleLogin=(e)=>{
-    e.preventDefault()
-    const form= e.target
-    const email =form.email.value
-    const password =form.password.value
-    console.log({email,password})
+  const handleLogin = (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const email = form.email.value;
+    const password = form.password.value;
 
     signIn(email, password)
-    .then((result)=>{
-      const user = result.user
-      console.log(user)
-      navigate(`${location.state ? location.state : "/"}`)
-    })
-    .catch((error) => {
-      const errorCode = error.code;
-      // const errorMessage = error.message;
-      // alert(errorCode,errorMessage)
-      setError(errorCode)
-    });
+      .then((result) => {
+        const user = result.user;
+        navigate(location.state?.from || "/");
+      })
+      .catch((error) => {
+        setError(error.code);
+      });
+  };
 
+  const handleForgetPassword = () => {
+    const email = emailRef.current.value;
+    setErrorMessage('');
 
-  } 
-  const handleForgetPassword=()=>{
-    console.log(emailRef.current.value)
-
-    const email = emailRef.current.value
-
-      setErrorMessage('');
+    if (!email) {
+      setErrorMessage("Please enter your email first.");
+      return;
+    }
 
     sendPasswordResetEmail(auth, email)
-    .then(()=>{
-      alert('A password reset email is sent.Please check your email')
-    })
-    .catch(error=>{
-      setErrorMessage(error.message)
-    })
-  }
+      .then(() => {
+        alert('A password reset email is sent. Please check your email.');
+      })
+      .catch((error) => {
+        setErrorMessage(error.message);
+      });
+  };
+
+  const handleGoogleSignIn = () => {
+    signInWithPopup(auth, provider)
+      .then(result => {
+        const user = result.user;
+        setUser(user);
+        navigate(location.state?.from || "/");
+      })
+      .catch(error => {
+        console.log(error);
+        setError("Google sign-in failed. Please try again.");
+      });
+  };
+
   return (
     <div className='flex justify-center min-h-screen items-center'>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
-        <h2 className='text-2xl font-semibold  text-center'>Login Your Account</h2>
-      <form onSubmit={handleLogin} className="card-body">
-        <fieldset className="fieldset">
-          {/* email */}
+        <h2 className='text-2xl font-semibold text-center'>Login to Your Account</h2>
+        <form onSubmit={handleLogin} className="card-body">
+          <fieldset className="fieldset">
+            {/* Email */}
+            <label className="label text-xs font-bold">Email</label>
+            <input
+              name='email'
+              ref={emailRef}
+              type="email"
+              className="input"
+              required
+              placeholder="Email"
+            />
 
-          <label className="label text-xs font-bold">Email</label>
-          <input name='email' ref={emailRef} type="email" className="input" required placeholder="Email" />
-          {/* password */}
+            {/* Password */}
+            <label className="label text-xs font-bold">Password</label>
+            <div className='relative'>
+              <input
+                name='password'
+                required
+                minLength="8"
+                pattern="(?=.*\\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                title="Must contain at least one number, one uppercase and lowercase letter, and at least 8 characters."
+                type={show ? 'text' : 'password'}
+                className="input"
+                placeholder="Password"
+              />
+              <button
+                type="button"
+                onClick={() => setShow(!show)}
+                className='absolute btn btn-xs top-2 right-6'
+              >
+                <FaEye />
+              </button>
+            </div>
 
-          <label className="label text-xs font-bold">Password</label>
+            {/* Forgot Password */}
+            <div 
+              onClick={handleForgetPassword} 
+              className="link link-hover text-xs font-bold cursor-pointer mt-2"
+            >
+              Forgot password?
+            </div>
 
-          <div className='relative'>
-          <input name='password'required 
-           minlength="8"
-           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
-           title="Must be more than 8 characters, including number, lowercase letter, uppercase letter"
-           type={show ? 'text' : 'password'} 
-           className="input" placeholder="Password" />
-          <button 
-           onClick={()=>{setShow(!show)}}
-           className='absolute btn btn-xs top-2 right-6'><FaEye /></button>
-          </div>
+            {/* Error Messages */}
+            {error && <p className='text-red-500 font-bold text-sm mt-2'>{error}</p>}
+            {errorMessage && <p className='text-red-500 font-bold text-sm mt-2'>{errorMessage}</p>}
 
-          <div onClick={handleForgetPassword}><a className="link link-hover text-xs font-bold">Forgot password?</a></div>
-          
-            {error && <p className='text-red-500 font-bold text-xl'>Please Register</p> }
+            {/* Submit Button */}
+            <button type='submit' className="btn btn-neutral mt-4 text-xl">Login</button>
 
-          <button type='submit' className="btn btn-neutral mt-4 text-xl">Login</button>
-          <p className='font-semibold text-center text-xs font-bold pt-4'>Don't Have An Account?{" "}  <Link className='text-blue-500 underline text-xl' to={'/auth/register'}>Register</Link></p>
-        </fieldset>
-      </form>
-    </div>
+            {/* Google Sign-In Button */}
+            <button 
+              type='button' 
+              onClick={handleGoogleSignIn} 
+              className="btn mt-4 text-xl font-bold flex items-center gap-2"
+            >
+              <FcGoogle /> Sign in with Google
+            </button>
+
+            {/* Register Link */}
+            <p className='font-semibold text-center text-xs font-bold pt-4'>
+              Don't Have An Account?{" "}
+              <Link className='text-blue-500 underline text-xl' to={'/auth/register'}>Register</Link>
+            </p>
+          </fieldset>
+        </form>
+      </div>
     </div>
   );
 };
