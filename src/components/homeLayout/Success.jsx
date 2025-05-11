@@ -1,6 +1,8 @@
 import React from 'react';
 import Navbar from '../Navbar';
 import { Helmet } from 'react-helmet-async';
+import Footer from '../Footer';
+import Succeed from '../Succeed';
 
 const Success = () => {
   return (
@@ -9,6 +11,8 @@ const Success = () => {
         <title>Success</title>
       </Helmet>
       <Navbar></Navbar>
+      <Succeed></Succeed>
+      <Footer></Footer>
     </div>
   );
 };

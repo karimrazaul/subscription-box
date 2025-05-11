@@ -23,6 +23,7 @@ const HomeLayout = () => {
       </Helmet>
       <header>
       <Navbar></Navbar>
+      {import.meta.env.VITE_name}
       <Banner></Banner>
       <Subscription></Subscription>
       </header>

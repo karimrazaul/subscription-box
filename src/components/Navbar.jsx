@@ -11,8 +11,8 @@ const Navbar = () => {
     <li className='font-bold'><NavLink to={'/myprofile'}>MyProfile</NavLink></li>
     <li className='font-bold'><NavLink to={'/about'}>About</NavLink></li>
     <li className='font-bold'><NavLink to={'/success'}>Success</NavLink></li>
-    
   </>
+
   const handleLogOut=()=>{
     console.log('user try to logout')
     logOut().then(() => {
@@ -21,9 +21,9 @@ const Navbar = () => {
       console.log(error)
     });
   }
+
   return (
-    <div className="navbar bg-purple-600  shadow-sm mt-3 mx-auto">
-      <div className=''>{user && user.email}</div>
+    <div className="navbar bg-purple-600 shadow-sm mt-3 mx-auto">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -43,12 +43,13 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end gap-3">
-      <img className='w-10 rounded-full' src={`${user ? user.photoURL 
-          : icon}`} alt="" />
-      {
-        user ? <button onClick={handleLogOut} className='btn'>LogOut</button> :   <Link to={'/auth/login'} className="btn">Login</Link> 
-      }
-      
+        <div className="relative group">
+          <img className='w-10 rounded-full' src={`${user ? user.photoURL : icon}`} alt="" />
+          {user && <div className="absolute top-full left-0 mt-1 px-2 py-1 bg-gray-800 text-white text-xs rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300">{user.displayName}</div>}
+        </div>
+        {
+          user ? <button onClick={handleLogOut} className='btn'>LogOut</button> :   <Link to={'/auth/login'} className="btn">Login</Link> 
+        }
       </div>
     </div>
   );

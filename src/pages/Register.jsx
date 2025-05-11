@@ -13,6 +13,7 @@ const auth = getAuth(app)
 
 const Register = () => {
   // const [user , setUser] = useState(null)
+ const [name, setName]= useState()
   const provider = new GoogleAuthProvider
 
   const handleGoogleSignIn = () => {
@@ -85,7 +86,11 @@ const Register = () => {
           <fieldset className="fieldset">
 
             <label className="label text-xs font-bold">Name</label>
-            <input name='name' type="text" className="input" placeholder="Name" required />
+            <input name='name' type="text"
+            value={name}
+            onChange={(e)=>setName(e.target.value)}
+
+             className="input" placeholder="Name" required />
 
             {nameError && <p className='text-red-500 font-bold'>{nameError}</p>}
 
